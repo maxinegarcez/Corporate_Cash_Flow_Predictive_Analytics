@@ -1,0 +1,194 @@
+{
+  "module": "14_PUBLICATION_PACKAGE",
+  "version": "1.0.0",
+  "status": "READY_FOR_REVIEW",
+  "channel": "GITHUB",
+  "release": "RELEASE_20261229_103531_214976",
+  "dashboard_run": "DASHBOARD_20261229_101836_847076",
+  "dashboard_manifest_sha256": "ea7cb1cb0b13b642c81d503a7b460d2efacef480ad4b33c372ef0f1661ebb1a0",
+  "stress_run": "STRESS_20261229_100645_031995",
+  "synthetic_data": true,
+  "automatically_published": false,
+  "files": [
+    {
+      "file": ".gitignore",
+      "sha256": "5d01736c2d3451048441c0c836c0964ec4ddd9fbb8150ce41ea27f7292e25912",
+      "bytes": 62
+    },
+    {
+      "file": "DEPLOYMENT.md",
+      "sha256": "8c0353a597f16678e123ee15f81d903d025d2471ed45e938006236af2037f662",
+      "bytes": 1023
+    },
+    {
+      "file": "docs/.nojekyll",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "file": "docs/index.html",
+      "sha256": "82dd871b7dd830f3e254106825b93ef2ba5cd12a5ff37236288c5a7cde11972f",
+      "bytes": 929971
+    },
+    {
+      "file": "figures/cash_sensitivity_tornado.png",
+      "sha256": "1b2109f2b30df6d7895ca735d988499d47dbfc5300ff2b1d141bbd8421e3d2cf",
+      "bytes": 75866
+    },
+    {
+      "file": "figures/holdout_interval_coverage.png",
+      "sha256": "04aad8d818fd9e02daa4369314ac08b4cb8ac7d356368d24b35a1e600660a9ef",
+      "bytes": 37961
+    },
+    {
+      "file": "figures/liquidity_percentiles_and_buffer.png",
+      "sha256": "964bfbe9b3f236bc0c5d799257e8b81b28cea4f53ca00504ed5bde790546de2a",
+      "bytes": 95424
+    },
+    {
+      "file": "figures/liquidity_scenario_distributions.png",
+      "sha256": "d6b3c8ed702af7df1764592b77ae8755321767bb62ca2019815f039b4fee8e7c",
+      "bytes": 85375
+    },
+    {
+      "file": "figures/liquidity_stress_scenarios.png",
+      "sha256": "f0fa7d390cbc8f46c83e5312358f3dcdea26c3588e98d0b400376253f07e06af",
+      "bytes": 108126
+    },
+    {
+      "file": "figures/monte_carlo_risk_matrix.png",
+      "sha256": "a70c4f166491e1d91d4c6593410229c277f9fc9436c5377b73df99b084c9e3cf",
+      "bytes": 133264
+    },
+    {
+      "file": "figures/regression_stress_testing.png",
+      "sha256": "843518012fbfc304440f5e1b5cd3e28d2ee13dce2363ddb96c3a95fde8849a20",
+      "bytes": 195045
+    },
+    {
+      "file": "netlify.toml",
+      "sha256": "3ef1fa15bc9df4f5050e6881cf3342d3752ee542f40671e889a694f7718376a8",
+      "bytes": 27
+    },
+    {
+      "file": "README.md",
+      "sha256": "11adc36cce224638ef552a5a77322547a7e1ca54088e27105c084b396ee303c3",
+      "bytes": 2757
+    },
+    {
+      "file": "requirements.txt",
+      "sha256": "2af922deee5dfeb8c6ede74115094daf8c31baaafe84f7b1e3bf411f181eb643",
+      "bytes": 170
+    },
+    {
+      "file": "results/07_cash_forward_forecast.csv",
+      "sha256": "f2af154f09b5e7ce79edd1b5c629d59b14ddf62f40e2252813b29c003f797e76",
+      "bytes": 1128
+    },
+    {
+      "file": "results/08_liquidity_scenario_risk.csv",
+      "sha256": "b3f65c07f60b789bccb38560d50362b2831f76bbc71a15f789feaae3d0d9b5a0",
+      "bytes": 3873
+    },
+    {
+      "file": "results/09_interval_coverage.csv",
+      "sha256": "59a4ccf76293cf72f7e782fcc02998ad038b44bf083f8a393333799328e386d3",
+      "bytes": 512
+    },
+    {
+      "file": "results/12_cash_backtest_summary.csv",
+      "sha256": "98088fbc78dd041e5a7714599295f05e34d72ebb18d39964e156d39c784f8a5b",
+      "bytes": 521
+    },
+    {
+      "file": "results/13_ar_test_metrics.csv",
+      "sha256": "d111dcdf014c869a3d3190a0a734ed9fef8c008f229b2dc80f1fcbb0545836a0",
+      "bytes": 490
+    },
+    {
+      "file": "REVIEW_REQUIRED.txt",
+      "sha256": "9522ebedb60c0a6c715ebe94bf97bf5786131f57f30e744c0f93be7561595a12",
+      "bytes": 58
+    },
+    {
+      "file": "SCRIPTS/00_ENVIRONMENT_CHECK.py",
+      "sha256": "00ac715b411f5a457f97db436d3a56b9d04c7a0a7e21964463d0e5c90212dd6e",
+      "bytes": 15547
+    },
+    {
+      "file": "SCRIPTS/01_SYNTHETIC_DATA_GENERATION.py",
+      "sha256": "b3001ab52e27091c3f90019f2af07fa5f77ca8f269c18f85fabf368cbf2f8c3c",
+      "bytes": 45702
+    },
+    {
+      "file": "SCRIPTS/02_DATA_QUALITY_VALIDATION.py",
+      "sha256": "1cd4a48c7a6e315a36968d02ac040b462e0183eae78ea9149128317299b9b5fa",
+      "bytes": 50892
+    },
+    {
+      "file": "SCRIPTS/03_FINANCIAL_DATA_ENGINEERING.py",
+      "sha256": "2985aa7f48023bd5b89ad676ced5a4b0ce18550f810c2015cb614279d86751c1",
+      "bytes": 41417
+    },
+    {
+      "file": "SCRIPTS/04_BANK_RECONCILIATION.py",
+      "sha256": "dcb4ba887a7a29702ec322644dc5b6fe6dfdef5ee4065bf06a1a65fc5fa0b888",
+      "bytes": 45769
+    },
+    {
+      "file": "SCRIPTS/05_DIRECT_CASH_FLOW.py",
+      "sha256": "81a34839d4aa9f2788b7e13615dcc76ed6dcab2358b517b566267b882c5d3730",
+      "bytes": 45999
+    },
+    {
+      "file": "SCRIPTS/06_DAILY_CASH_POSITION.py",
+      "sha256": "6c99f51a2412502af5dc82e4819ed3f92685fb00689a056afe100561316d6172",
+      "bytes": 46046
+    },
+    {
+      "file": "SCRIPTS/07_FINANCIAL_KPIS.py",
+      "sha256": "c9a909cb5437b180979cec7019737bcda6fc03c68abaa1e69676828c2afb784c",
+      "bytes": 48279
+    },
+    {
+      "file": "SCRIPTS/08_EXPLORATORY_DATA_ANALYSIS.py",
+      "sha256": "67154a54442375126a9f468bc591525ffca83ea20789b92b92b4e76ca053209a",
+      "bytes": 47723
+    },
+    {
+      "file": "SCRIPTS/09_FEATURE_ENGINEERING.py",
+      "sha256": "6857d98100941afca16dd97936dcc25ba6e411d10ef66a35c852e81c1068a76b",
+      "bytes": 38559
+    },
+    {
+      "file": "SCRIPTS/10_PREDICTIVE_MODELING.py",
+      "sha256": "40dff31625a59c262ff28a51a0239d667221cab2909c1a5ac1a63176e674b128",
+      "bytes": 39340
+    },
+    {
+      "file": "SCRIPTS/11_MODEL_EVALUATION_BACKTESTING.py",
+      "sha256": "fbc953c7db0b8b8364041e94be7565b34d048038bcb9144ca0800463afbce7a7",
+      "bytes": 41147
+    },
+    {
+      "file": "SCRIPTS/12_MONTE_CARLO_LIQUIDITY_STRESS_TESTING_V2.py",
+      "sha256": "8ea0f26c8a99b06bab01d44fbab2d149550e52d78eaa70ed5e1587dcf42c033c",
+      "bytes": 48961
+    },
+    {
+      "file": "SCRIPTS/13_TREASURY_FPA_DASHBOARD_V2.py",
+      "sha256": "bfef87e32689a49b10e5513642cf0a8d552db5154a5effa0fc3e00255229958c",
+      "bytes": 43322
+    },
+    {
+      "file": "SCRIPTS/14_publication_package.py",
+      "sha256": "1576914b2bc9355abcfa4f140311b084e60306005e68016439b148ad834bcf34",
+      "bytes": 29165
+    },
+    {
+      "file": "source_inventory.csv",
+      "sha256": "41e7c403754005ce8550b0336e8485275d5cf68b007be411d03d4faaffd2c37e",
+      "bytes": 1233
+    }
+  ]
+}
